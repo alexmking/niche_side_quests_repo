@@ -3,7 +3,7 @@
 # Required parameters:
 # @raycast.schemaVersion 1
 # @raycast.title Add Question to QUESTIONS-TO-ASK Section of WorkRef
-# @raycast.mode compact
+# @raycast.mode silent
 # @raycast.argument1 { "type": "text", "placeholder": "question" }
 # @raycast.description Add a question to the QUESTIONS-TO-ASK section of ssot-workref.txt
 # @raycast.packageName Developer Utils
