@@ -29,12 +29,19 @@ edit-app-specific-hotkeys.txt
 pathPicker
 ; div snippet
 ; sep snippet
+; question     or    ; qanda    or       ; qa 
 ; 121openscada snippets for trunks
 hyper-spacebar
 hyper-\ -- univ code format for jira/teams etc
 hyper-b -- play/pause white noise (also alt-opt-w)
 cleanup-cppsessions (rayc)
 open-latest-cppsession (rayc)
+add-question-to-question-to-ask-section (alias question or addquestion)
+add-TERM-to-question-to-ask-section (alias term or addterm)
+CONSIDER: giving fzf keyb command its own hotkey BC...if the actual use-case of fzf-keyb command is PERFECT for hotkey triggering, bc of how on-the-fly shortcut-lookups are
+    >> Could also include BOTH the keybvis and vscode-keybvis htmls in this search (to avoid having two sep hotkeys for essentially the same thing)
+        > OR... just use the keybvis.html alone, since the vscode keyb vis is already setup for the HYPER-Z / ultra-optimized / app-specific type of lookups right now...
+    >> Maybe try to put it near the HYPER-Z app-specfic shortcut, for simplicity sake...
 
 
 

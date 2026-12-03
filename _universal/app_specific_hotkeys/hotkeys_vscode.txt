@@ -1,5 +1,22 @@
 app-specific hotkeys: vscode
 
+🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+⭐ IMP FOR THIS VSCODE.TXT FILE: 🆘README🆘
+⭐ ->> we may want it to search the vscode keybvis html instead of this hotkeys_vscode.txt since the html already does most of what we want this vscode.txt file to do here
+⭐ --------> HOWEVER, should spend some time thinking about this, as the html doesnt really have a nice Tier list of the shortcuts
+⭐ --------------> SO...we could consider ADDING a tier-list equiv to the vscode HTML...and maybe even the main keybvis html... 🤔
+Potential TODO list if we decide to do this:
+    1. prompt AI to create a tier-list section to current vscode html doc
+    2. give list of shortcuts for it to populate the section, or i can do myself...
+    3. 💥⚠️💥det how we'd handle updates to shortcuts, since we'd have to update them in both places...💥⚠️💥
+        -> sol1: ask AI for ideas how to avoid needing to update changes in 2 places
+        -> sol2: maybe the tier list entries could be populated by variables defined up top? so then would just need to change the def of variable 'hypers' and then it's 'update' would be inserted into both places...
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘
+
+
+
 [2nd TO LAST STEP:, Fix any and all super-long hotkey defintions, which throw off the readability etc of the doc]
 
 [VERY LAST STEP:, Transfer over the SHORTCUT-PIPELINE ONES ]
