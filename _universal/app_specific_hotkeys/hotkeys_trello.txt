@@ -1,5 +1,25 @@
 app-specific hotkeys: trello
 
+the-trello-protocol-shortcuts: (relevant during protocol)
+--------------------------------
+> comma ,  === move card to left-adj list
+> arrow keys === move highlight/selected card
+> pageUp & pageDown ===extra fast way to move up/down a giant list (since were discouraging mouse usage, this pageUp/down functionality is actually super useful/needed...
+> labels 1-9 & 0  === assign labels to card (1-9 for specific labels, 0 for no label)
+> c  === archive card
+> d  === add date to card
+> ?? anything else?? 
+> ?? anything else?? 
+> ?? anything else?? 
+> ?? anything else?? 
+> ?? anything else?? 
+> ?? anything else?? 
+> ?? anything else?? 
+
+
+
+
+
 ========================================================================
 S + A TIER
 ========================================================================
