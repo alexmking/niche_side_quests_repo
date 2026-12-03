@@ -445,85 +445,44 @@ Q: getting more concrete understanding of when freeze changes actually become vi
 A:
 -----
 
-Q:
+Q: test question here
 A:
 -----
 
-Q:
+Q: another test question
 A:
 -----
 
-Q:
+Q: another test question 44
 A:
 -----
 
-Q:
+Q: test question when no empty entires to use
 A:
 -----
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
 
-Q:
-A:
------
+
+
+
+
+
+
+
 
 
 
@@ -554,6 +513,8 @@ DEF-calc ---- (iow what is a 'calc')
 DEF-dac-server ---- FIXME!!
 DEF-viewpoint ---- FIXME
 DEF-Archival-Groups ---- TBD??
+DEF-another test2 ---- tesrtef tmp del me
+DEF-test 1 term here ---- tmp delete me if works
 
 ----------------------------------------------------------------------
 ,.enhancements/goodIdeas-for-this-section:
