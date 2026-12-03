@@ -437,19 +437,93 @@ MISC...
 ,.QUESTIONS-TO-ASK / durMeetings
 ,.durMeetings
 ========================================================================
+[TIP: ctrl-f on ,.question or ,.durmeetings to quick jump to this section for all the times you want to quickly add a question you come across during the day etc]
 [KIM: TMP: listen to each persons turn and write down any/everything that you're unfamilair with]
+[ENHANCEMENT: setup a new raycast command to quickly add a new Q/A entry to this section, just like we already have setup/working w the 'add term to DEF section of WorkRef' command]
+
+Q: getting more concrete understanding of when freeze changes actually become visible in our repos/APC profiles: if it's freeze week and I merge change X, say Jan 10th, then how long until i will be able to actually see the change in our src code / repo / APC profiles? First it need to go through QA testing, which i think is 2 weeks, then what? So is the answer 1-month from freeze day? Or something similar?
+A:
+-----
+
 Q:
 A:
-    -
+-----
+
 Q:
 A:
-    -
+-----
+
 Q:
 A:
-    -
+-----
+
 Q:
 A:
-    -
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
+
+Q:
+A:
+-----
 
 
 
