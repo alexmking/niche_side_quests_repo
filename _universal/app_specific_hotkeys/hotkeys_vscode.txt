@@ -10,8 +10,12 @@ Potential TODO list if we decide to do this:
     1. prompt AI to create a tier-list section to current vscode html doc
     2. give list of shortcuts for it to populate the section, or i can do myself...
     3. 💥⚠️💥det how we'd handle updates to shortcuts, since we'd have to update them in both places...💥⚠️💥
-        -> sol1: ask AI for ideas how to avoid needing to update changes in 2 places
-        -> sol2: maybe the tier list entries could be populated by variables defined up top? so then would just need to change the def of variable 'hypers' and then it's 'update' would be inserted into both places...
+        IDEAS:
+            -> sol1: ask AI for ideas how to avoid needing to update changes in 2 places
+            -> sol2: maybe the tier list entries could be populated by variables defined up top? so then would just need to change the def of variable 'hypers' and then it's 'update' would be inserted into both places...
+            -> 🩷sol3: we define some tag or textString like [A] and [B] etc, that we can append to the comment of the shortcut itself, and THEN just have the script itself manually gather all the As, then all the Bs etc (
+                ->🩷 IOW: make the script do the heavy lifting by manually generating the list of A, B and C tier shortcuts by searching on the specific tags/strings we designated for it...
+                    ->🩷 Only downside would be it taking extra-long to generate the tiers each time....but i think if we set up our tag/string definitions properly, we can get the manual-search the script does to be fairly efficient
 ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
 🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘🆘README🆘
 
