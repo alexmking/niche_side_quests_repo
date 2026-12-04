@@ -1137,11 +1137,13 @@ Keyboard Shortcuts Visualizer:
 
         // the picker scripts hotkeys: (A,S,D,F,P) (A==all, S==snippet, D==dir, F==file, P==path, ❗TODO❗ what should CONFIG-PICKER's be?)
         'a': { action: 'all-in-1 picker', color: 'light-blue' },      // hyper-a    (NAME CHANGE SOON MAYBE: omni-picker, universal-picker, univ-picker, master-picker, all-in-one picker etc everything-picker
-        's': { action: 'fzf keybvis', color: 'yellow' },     // hyper-s    launches the fzf lookup of our keybvis html (TBD: we may expand this to include the other html keybvis for vscode...)
         'd': { action: 'dir picker', color: 'light-blue' },   // hyper-d    dir-picker
         'f': { action: 'file picker', color: 'light-blue' },  // hyper-f    file-picker
         'p': { action: 'path picker', color: 'light-blue' },  // hyper-p    path-picker
-        'x': { action: 'config picker', color: 'light-blue' },  // hyper-x  config-picker
+
+        // TMP: currently deciding between hyper-S and hyper-X for this keybvis shortcut...(well free the other once we make a decision obvi)
+        's': { action: 'fzf keybvis', color: 'yellow' },     // hyper-s    launches the fzf lookup of our keybvis html (TBD: we may expand this to include the other html keybvis for vscode...)
+        'x': { action: 'fzf keybvis', color: 'yellow' },    // hyper-x  launches the fzf lookup of our keybvis html (TBD: we may expand this to include the other html keybvis for vscode...)
 
 
         'l': 'leetauto small',      // hyper-l
