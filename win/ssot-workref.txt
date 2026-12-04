@@ -518,25 +518,10 @@ Q: getting more concrete understanding of when freeze changes actually become vi
 A:
 -----
 
-Q: test question here
+Q: 
 A:
 -----
 
-Q: another test question
-A:
------
-
-Q: another test question 44
-A:
------
-
-Q: test question when no empty entires to use
-A:
------
-
-Q: test queston to hopefully exist after done adding
-A:
------
 
 
 

@@ -41,7 +41,7 @@ FILE="D:\git\niche_side_quests_repo\win\ssot-workref.txt"
 
 
 QUESTION="$1"
-python_script="D:\git\niche_side_quests_repo\win\add_question_to_workref_questions_section.py"
+python_script="D:\git\niche_side_quests_repo\win\scr-add_question_to_workref_questions_section.py"
 
 if [ -n "$QUESTION" ]; then
     python "$python_script" "$QUESTION"

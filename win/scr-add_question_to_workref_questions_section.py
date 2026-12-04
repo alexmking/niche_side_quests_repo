@@ -22,7 +22,10 @@ from pathlib import Path
 
 
 SECTION_START_TOKEN = ",.QUESTIONS-TO-ASK"
-SECTION_END_TOKEN = ",.DEF MAPPINGS"
+SECTION_END_TOKEN = ",.durMeetings"
+# SECTION_END_TOCKEN = ",.durMeetings"
+# SECTION_END_TOKEN = ",.DEF MAPPINGS"
+
 ENTRY_SEPARATOR = "-----"
 
 
