@@ -6972,7 +6972,6 @@
         "aliases": [
           "sklearn",
           "Scikit Learn",
-          "scikit learn",
           "Python scikit-learn",
           "sklearn Library"
         ],
@@ -10093,7 +10092,6 @@
         "subcategory": "",
         "aliases": [
           "Wasm",
-          "WASM",
           "WebAssembly Binary Format",
           "WebAssembly Runtime Target",
           "WebAssembly Module"
@@ -30848,7 +30846,6 @@
         "aliases": [
           "Kind",
           "Kubernetes IN Docker",
-          "Kubernetes in Docker",
           "kind Kubernetes",
           "Local Kubernetes in Docker"
         ],
@@ -38528,131 +38525,6 @@
           "Network Automation",
           "Virtual Switch",
           "Infrastructure as Code"
-        ]
-      },
-      {
-        "id": "vpc",
-        "name": "Virtual Private Cloud",
-        "continent": "Infrastructure",
-        "category": "Networking",
-        "subcategory": "",
-        "aliases": [
-          "VPC",
-          "Virtual Private Cloud Network",
-          "Cloud VPC",
-          "Private Cloud Network",
-          "AWS VPC"
-        ],
-        "notes": "Logically isolated virtual network inside a cloud platform used to define IP ranges, subnets, routing, gateways, firewall rules, and network boundaries for cloud resources.",
-        "tags": [
-          "networking",
-          "cloud-networking",
-          "cloud-computing",
-          "infrastructure",
-          "virtual-network",
-          "subnet",
-          "routing",
-          "security"
-        ],
-        "whatIsIt": "A logically isolated virtual network in a cloud environment where cloud resources can be placed, routed, segmented, and secured.",
-        "description": "A Virtual Private Cloud is a cloud networking construct that gives teams an isolated network boundary inside a public cloud platform. Developers, infrastructure engineers, and platform teams use VPCs to define private IP address ranges, subnets, route tables, internet gateways, NAT gateways, firewall rules, security groups, peering connections, VPN connections, and network access patterns for cloud resources. VPCs are strongly associated with AWS, but the same general concept exists across other cloud platforms under names such as virtual networks or cloud networks. VPC should be classified under Networking because it is primarily a network isolation, routing, and segmentation concept, even though it is usually implemented inside cloud platforms.",
-        "usedWith": [
-          "AWS",
-          "Azure",
-          "Google Cloud Platform",
-          "Oracle Cloud Infrastructure",
-          "IBM Cloud",
-          "EC2",
-          "Subnets",
-          "CIDR",
-          "NAT",
-          "VPN",
-          "Firewall",
-          "Load Balancer"
-        ],
-        "builtOn": [
-          "Cloud Computing",
-          "Virtual Networking",
-          "IP Addressing",
-          "CIDR",
-          "Subnets",
-          "Routing",
-          "Network Isolation"
-        ],
-        "builtUponBy": [
-          "Cloud Application Hosting Workflows",
-          "Cloud Network Architecture",
-          "Private Subnet Deployment Workflows",
-          "Multi-Tier Application Architecture",
-          "Hybrid Cloud Connectivity",
-          "Cloud Security Architecture",
-          "Kubernetes Cluster Networking",
-          "Infrastructure as Code Workflows",
-          "Enterprise Cloud Landing Zones"
-        ],
-        "runsOn": [
-          "AWS",
-          "Azure",
-          "Google Cloud Platform",
-          "Oracle Cloud Infrastructure",
-          "IBM Cloud",
-          "Cloud Networking Platforms"
-        ],
-        "alternatives": [
-          "On-Premises Network",
-          "Private Cloud Network",
-          "Software-Defined Network",
-          "Azure Virtual Network",
-          "Google VPC Network",
-          "Oracle Virtual Cloud Network",
-          "IBM Cloud VPC"
-        ],
-        "partOf": [
-          "Networking",
-          "Cloud Networking",
-          "Cloud Infrastructure",
-          "Infrastructure",
-          "Cloud Security",
-          "Virtual Networking",
-          "Network Architecture",
-          "Cloud Computing"
-        ],
-        "includes": [],
-        "examples": [
-          "AWS VPC",
-          "Private subnet for backend servers",
-          "Public subnet for load balancers",
-          "Route table sending outbound traffic through a NAT gateway",
-          "VPC peering connection between two cloud networks",
-          "VPN connection from on-premises network to cloud VPC",
-          "EC2 instances launched inside a VPC",
-          "Kubernetes cluster deployed into VPC subnets",
-          "Terraform-managed VPC configuration"
-        ],
-        "useCases": [
-          "Isolating cloud resources in a private network",
-          "Designing cloud network architecture",
-          "Creating public and private subnets",
-          "Controlling inbound and outbound network traffic",
-          "Connecting cloud resources to on-premises networks",
-          "Supporting multi-tier application architectures",
-          "Securing cloud workloads with network boundaries",
-          "Routing traffic through gateways and load balancers",
-          "Managing cloud infrastructure through Terraform"
-        ],
-        "relatedConcepts": [
-          "Cloud Networking",
-          "Subnet",
-          "CIDR",
-          "Route Table",
-          "NAT",
-          "VPN",
-          "Firewall",
-          "Security Group",
-          "Load Balancer",
-          "Private IP Address",
-          "Public IP Address",
-          "Software-Defined Networking"
         ]
       },
       {
@@ -69414,8 +69286,7 @@
         "aliases": [
           "GDB",
           "GNU-debugger",
-          "GNU Debugger GDB",
-          "gdb"
+          "GNU Debugger GDB"
         ],
         "notes": "Interactive debugger from the GNU project commonly used to inspect, step through, and diagnose native programs, especially C and C++ applications.",
         "tags": [
@@ -71065,7 +70936,6 @@
         "aliases": [
           "Java Debugging",
           "JDB",
-          "jdb",
           "Java Debugger Tool",
           "JVM Debugger"
         ],
@@ -73590,8 +73460,7 @@
         "aliases": [
           "PySpy",
           "Python py-spy",
-          "Python Sampling Profiler",
-          "pyspy"
+          "Python Sampling Profiler"
         ],
         "notes": "Sampling profiler for Python applications used to inspect CPU usage, stack traces, and performance bottlenecks without modifying the running program.",
         "tags": [
