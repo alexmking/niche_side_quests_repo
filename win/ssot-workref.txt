@@ -438,15 +438,81 @@ MISC...
 ,.DEFS
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
->ABOUT THIS SECTION: 2 column format (definition, description), layout for definitions, acronyms, scripts, processes.exe etc
+    > ABOUT:        2 column format (definition, description), layout for definitions, acronyms, scripts, processes.exe etc
+    > SUBSECTIONS:  QUESTIONS-TO-ASK, DEF-MAPPINGS, durMeetings
+
+
+
 
 ========================================================================
-,.QUESTIONS-TO-ASK / durMeetings
-,.durMeetings
+,.DEF MAPPINGS (use for when need a quick reminder of what something is, such as 'what does LPMD do again?')
+,.dev?
+========================================================================
+    (this section would be akin to the ACRONYMNS tab + the processes-defintions stuff too, sorta, except it includes any/all terms/words that I think would be useful to have a quick def on)
+    FZF-SCRIPT-FOR-THIS-SECTION: D:\git\niche_side_quests_repo\win\fzf-def-search.cmd
+    ----------------------------------------------------------------------
+    DEF-osii_mcp.xml ---- ❗TODO❗
+    DEF-SWR ---- ❗TODO❗
+    DEF-SDP ---- ❗TODO❗
+    DEF-WPS ---- ❗TODO❗
+    DEF-ADMS ---- ❗TODO❗
+    DEF-TLQ ---- ❗TODO❗
+    DEF-otsfw_eval.c ---- ❗TODO❗
+    DEF-LPMD ---- ❗TODO❗
+    DEF-dbset ---- ❗TODO❗
+    DEF-dbstruct ---- ❗TODO❗
+    DEF-otsfw_adaptor ---- ❗TODO❗
+    DEF-DGM ---- ❗TODO❗
+    DEF-EMS ---- Energy Management System (often related to DGM)
+    DEF-monarch ---- monarch is an acronym for "multi-platform open network architecture". Usually monarch is referring to all our DGM software. It is Operations-Technology (OT) software, which is typically used as broader term for SCADA + EMS software.
+    DEF-calc ---- (iow what is a 'calc')
+    DEF-dac-server ---- FIXME!!
+    DEF-viewpoint ---- FIXME
+    DEF-Archival-Groups ---- TBD??
+    DEF-another test2 ---- tesrtef tmp del me
+    DEF-test 1 term here ---- tmp delete me if works
+
+----------------------------------------------------------------------
+,.enhancements/goodIdeas-for-this-section:
+----------------------------------------------------------------------
+    -create script command and potentially designate a HYPER trigger just like we have for SnippetPicker (hyper-S), filePicker(hyper-F) etc
+        -this way, any time we want a quick def of something, we can just immediately trigger the script-command lookup and start typing the term   
+        -EX: what does LPMD do again? --> press HYPER-foo then type LPMD and boom it should bring us right to LPMDs line in this section
+    -each entry in this section should have a designated prefix, like 'DEF-' so our HYPER-foo results always have ONLY this one match 💥 (otherwise when we search LPMD, well likely get several diff matcches across this doc and then have to find it manually)
+        - EXAMPLE: the entries would look like below:
+            DEF-LPMD =>     insert defintion here ... blah blah
+            DEF-OTSFW =>    insert defintion here ... blah blah
+            DEF-scadaInterface =>   insert defintion here ... blah blah
+            DEF-osii_mcp.xml =>     insert defintion here ... blah blah
+            DEF-newTerm =>          blah blah
+            DEF-newTerm =>          blah blah
+            DEF-newTerm =>          blah blah
+
+    - add logic in our script command to always 💥add this prefix "DEF-" to the input string (this way we can just input LPMD instead of DEF-LPMD)
+
+    - IF POSSIBLE: we'll START with the HYPER searching WorkRef...BUT ... we'd WANT this search to span BOTH our Ref docs (workRef and Ref)...(otherwise we'd end up w the extra step of thinking if this term would be in Ref or WorkRef which is what we DEFINITLY do not want) + (i doubt there will be many entries from Ref anyway. The majority of time itll be WorkRef since those are the terms i'd likely need to be reminded of what they do/defintion)
+
+    - sub-sections/headers to consider adding later as a way to have at least SOME super basic organization to all the giant list of terms:
+        ------ CATCHALL(sort-later) -------
+        ------ SCRIPTS-&-PROCESSES -------
+        ------ TERMS -------
+        ------ FILES -------
+
+
+
+
+
+
+
+
+
+
+
+========================================================================
+,.QUESTIONS-TO-ASK / 
+,.
 ========================================================================
 [TIP: ctrl-f on ,.question or ,.durmeetings to quick jump to this section for all the times you want to quickly add a question you come across during the day etc]
-[KIM: TMP: listen to each persons turn and write down any/everything that you're unfamilair with]
-[ENHANCEMENT: setup a new raycast command to quickly add a new Q/A entry to this section, just like we already have setup/working w the 'add term to DEF section of WorkRef' command]
 
 Q: getting more concrete understanding of when freeze changes actually become visible in our repos/APC profiles: if it's freeze week and I merge change X, say Jan 10th, then how long until i will be able to actually see the change in our src code / repo / APC profiles? First it need to go through QA testing, which i think is 2 weeks, then what? So is the answer 1-month from freeze day? Or something similar?
 A:
@@ -499,107 +565,27 @@ A:
 
 
 
+
+
+
+
+
+
+
+
+
+
 ========================================================================
-,.DEF MAPPINGS (use for when need a quick reminder of what something is, such as 'what does LPMD do again?')
-,.dev?
+,.durMeetings
+,.dev? [TMP decided it's best to keep Q and A section sep from durMeetings, and let durMeetings section be more formless/freehand]
 ========================================================================
-(this section would be akin to the ACRONYMNS tab + the processes-defintions stuff too, sorta, except it includes any/all terms/words that I think would be useful to have a quick def on)
-FZF-SCRIPT-FOR-THIS-SECTION: D:\git\niche_side_quests_repo\win\fzf-def-search.cmd
-----------------------------------------------------------------------
-DEF-osii_mcp.xml ---- ❗TODO❗
-DEF-SWR ---- ❗TODO❗
-DEF-SDP ---- ❗TODO❗
-DEF-WPS ---- ❗TODO❗
-DEF-ADMS ---- ❗TODO❗
-DEF-TLQ ---- ❗TODO❗
-DEF-otsfw_eval.c ---- ❗TODO❗
-DEF-LPMD ---- ❗TODO❗
-DEF-dbset ---- ❗TODO❗
-DEF-dbstruct ---- ❗TODO❗
-DEF-otsfw_adaptor ---- ❗TODO❗
-DEF-DGM ---- ❗TODO❗
-DEF-EMS ---- Energy Management System (often related to DGM)
-DEF-monarch ---- monarch is an acronym for "multi-platform open network architecture". Usually monarch is referring to all our DGM software. It is Operations-Technology (OT) software, which is typically used as broader term for SCADA + EMS software.
-DEF-calc ---- (iow what is a 'calc')
-DEF-dac-server ---- FIXME!!
-DEF-viewpoint ---- FIXME
-DEF-Archival-Groups ---- TBD??
-DEF-another test2 ---- tesrtef tmp del me
-DEF-test 1 term here ---- tmp delete me if works
-
-----------------------------------------------------------------------
-,.enhancements/goodIdeas-for-this-section:
-----------------------------------------------------------------------
--create script command and potentially designate a HYPER trigger just like we have for SnippetPicker (hyper-S), filePicker(hyper-F) etc
-    -this way, any time we want a quick def of something, we can just immediately trigger the script-command lookup and start typing the term   
-    -EX: what does LPMD do again? --> press HYPER-foo then type LPMD and boom it should bring us right to LPMDs line in this section
--each entry in this section should have a designated prefix, like 'DEF-' so our HYPER-foo results always have ONLY this one match 💥 (otherwise when we search LPMD, well likely get several diff matcches across this doc and then have to find it manually)
-    - EXAMPLE: the entries would look like below:
-        DEF-LPMD =>     insert defintion here ... blah blah
-        DEF-OTSFW =>    insert defintion here ... blah blah
-        DEF-scadaInterface =>   insert defintion here ... blah blah
-        DEF-osii_mcp.xml =>     insert defintion here ... blah blah
-        DEF-newTerm =>          blah blah
-        DEF-newTerm =>          blah blah
-        DEF-newTerm =>          blah blah
-
-- add logic in our script command to always 💥add this prefix "DEF-" to the input string (this way we can just input LPMD instead of DEF-LPMD)
-
-- IF POSSIBLE: we'll START with the HYPER searching WorkRef...BUT ... we'd WANT this search to span BOTH our Ref docs (workRef and Ref)...(otherwise we'd end up w the extra step of thinking if this term would be in Ref or WorkRef which is what we DEFINITLY do not want) + (i doubt there will be many entries from Ref anyway. The majority of time itll be WorkRef since those are the terms i'd likely need to be reminded of what they do/defintion)
-
-- sub-sections/headers to consider adding later as a way to have at least SOME super basic organization to all the giant list of terms:
-    ------ CATCHALL(sort-later) -------
-    ------ SCRIPTS-&-PROCESSES -------
-    ------ TERMS -------
-    ------ FILES -------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[KIM: TMP TIP UNTIL I STOP FORGETTING: listen to each persons turn and write down *any/everything* that you're unfamilair with]
+[4-PART-MEETINGS-COMPET-EVAL:]
+    1.  be present/ actually listen
+    2.  use hyper-M durMeetings
+    3.  jot down any/all unfamiliar word/term/phrase/concept
+    4.  asked at least 1 question (or IOW, wasnt afraid to ask question(s))
+-  -  -  -  -  -  -  - div -  -  -  -  -  -  -  - 
 
 
 
