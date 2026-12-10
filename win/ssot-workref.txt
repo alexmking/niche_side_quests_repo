@@ -614,6 +614,8 @@ A:
 
 
 
+
+
 -zz-    (4/5)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -850,6 +852,173 @@ blah blah blah.
 ::::::::::::::::::::::divider::::::::::::::::::::::
 
 
+-zz-git
+# GIT PROMPT CHEAT SHEET
+```
+======================
+GIT PROMPT CHEAT SHEET
+======================
+
+BRANCH / POSITION
+-----------------
+main                → current branch
+feature/login       → current branch
+HEAD                → detached HEAD state
+
+FILE STATE INDICATORS
+---------------------
+!N   → Modified (unstaged changes)
++N   → Staged changes (ready to commit)
+?N   → Untracked files (not added to git)
+
+Example:
+main !13 +2 ?6
+→ 13 modified, 2 staged, 6 untracked
+
+
+REMOTE SYNC STATUS
+------------------
+⇡N   → Ahead of remote by N commits (need git push)
+⇣N   → Behind remote by N commits (need git pull)
+⇡N ⇣M → Diverged (both ahead and behind)
+
+Example:
+main ⇡3       → 3 commits ahead
+main ⇣2       → 2 commits behind
+main ⇡2 ⇣1    → diverged
+
+
+MERGE / REBASE STATES
+---------------------
+MERGING        → merge in progress
+REBASING       → rebase in progress
+CHERRY-PICKING → cherry-pick in progress
+
+(avoid switching branches until resolved)
+
+
+STASH
+-----
+$N   → N stashes exist
+
+Example:
+$3 → 3 stashed changes
+
+
+CONFLICTS
+---------
+✖N   → N files have merge conflicts
+
+
+REPO STATUS
+-----------
+✔    → clean working directory
+✗    → dirty (has changes)
+
+
+QUICK VERIFY COMMANDS
+---------------------
+git status       → full detailed view
+git status -sb   → compact view (similar to prompt)
+
+
+MENTAL MODEL
+------------
+Where am I?        → branch name
+What changed?      → ! (modified), + (staged), ? (untracked)
+Am I synced?       → ⇡ / ⇣
+Anything unusual?  → merge, rebase, conflicts, stash
+
+
+EXAMPLE BREAKDOWN
+-----------------
+main !13 ?6
+
+main → branch
+!13  → 13 modified (unstaged)
+?6   → 6 untracked
+(no +) → nothing staged
+(no arrows) → in sync with remote
+```
+
+
+::::::::::::::::::::::divider::::::::::::::::::::::
+
+
+
+
+
+## FILE SYSTEM RULES (Quick Reference)
+#### ❗ RE-READ these frequently to help catch yourself falling into the same bad mental-model/habits 
+
+1. ⭐ Optimize for retrieval > storage
+   - You should find anything in ~5 seconds
+
+2. Top-level structure (keep it simple)
+   /Workspace
+     /Work
+     /Projects
+     /Learning
+     /Personal
+     /Inbox
+     /Archive
+
+3. Organize by purpose, NOT file type
+   - Group everything related to a project together
+   - Avoid: /Documents, /Images, /Code
+
+4. ⭐ Naming > folders
+   - Use clear, searchable names
+   - Formats:
+     YYYY-MM-DD - description
+     project - detail
+   - Bad: notes.txt
+   - Good: kafka-backpressure-notes.md
+
+5. Keep folder depth shallow (≤3 levels)
+   - Avoid deep nesting
+   - Use filenames instead
+
+6. Active vs Archive
+   - Keep current work clean
+   - Move finished work to /Archive
+
+7. Standard project structure
+   project-name/
+     README.md
+     notes.md
+     /src
+     /scripts
+     /docs
+     /assets
+
+8. Use a dropzone/Inbox
+   /dropzone 
+   - Dump files quickly
+   - Clean weekly
+
+9. Weekly cleanup (10 min)
+   - Rename files
+   - Move from Inbox
+   - Archive old work
+
+10. ⭐ Design for search
+   - Use keywords in filenames
+   - Think: “what would I type to find this?”
+
+11. Avoid
+   - Too many folders
+   - Over-organizing
+   - Perfectionism
+
+
+
+- [ ] Task not done
+- [x] Task done  
+
+
+
+::::::::::::::::::::::divider::::::::::::::::::::::
 
 
 
